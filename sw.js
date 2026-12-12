@@ -1,9 +1,9 @@
 /* Duskspire offline shell. Bump CACHE when shipping a new build. */
-const CACHE = 'duskspire-v1-1';
+const CACHE = 'duskspire-v1-2';
 const ASSETS = [
   "./",
   "./assets/index-BfGp6OJo.css",
-  "./assets/index-DI6CR0k_.js",
+  "./assets/index-De0B-K3V.js",
   "./favicon.svg",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
